@@ -139,10 +139,118 @@ function App() {
         {/* Resume Page */}
         <section
           id="Resume"
-          className="w-full min-h-screen flex items-center justify-center pt-16 bg-cyan-950"
+          className="w-full min-h-screen grid items-center justify-center py-26 bg-cyan-950 gap-7 "
         >
-          <div className="flex justify-center items-center">
+          <div className="flex justify-center items-center gap-1">
             <div className="w-4 h-4 bg-yellow-300"></div>
+            <p className="text-4xl font-extrabold text-white">Resume</p>
+          </div>
+          <div className="flex justify-center items-center gap-65">
+            <p className="text-2xl font-semibold  text-amber-300">Experience</p>
+            <a
+              href="/file/CV.pdf"
+              className="btn btn-warning text-white rounded-4xl px-9"
+            >
+              Download CV
+            </a>
+          </div>
+          <div className="max-w-2xl mx-auto bg-white p-10 md:p-16 shadow-xl">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
+              <div className="md:col-span-5">
+                <p className="text-blue-500 font-bold text-lg">
+                  2024 - Present
+                </p>
+                <p className="uppercase text-sm font-semibold tracking-wider text-gray-900 mt-2">
+                  Front-End Developer
+                </p>
+                <p className="text-sm text-gray-700 mt-1">Inibisa</p>
+                <p className="text-sm text-gray-600 mt-4">Yogyakarta</p>
+              </div>
+              <div className="md:col-span-7 text-sm text-gray-700 leading-relaxed space-y-4">
+                <p>
+                  I'm a passionate Front-End Developer dedicated to building
+                  clean, responsive, and user-friendly web interfaces.
+                </p>
+                <p>
+                  Every line of code I write focuses on performance,
+                  accessibility, and pixel-perfect design to bring your vision
+                  to life on any screen.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="flex justify-start pl-16">
+            <p className="text-2xl font-semibold  text-amber-300">Education</p>
+          </div>
+          <div className="max-w-2xl mx-auto bg-white p-10 md:p-16 shadow-xl">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
+              <div className="md:col-span-5">
+                <p className="text-blue-500 font-bold text-lg">2020 - 2024</p>
+                <p className="uppercase text-sm font-semibold tracking-wider text-gray-900 mt-2">
+                  Universitas Alma Ata
+                </p>
+                <p className="text-sm text-gray-700 mt-1">
+                  Undergraduate Degree
+                </p>
+                <p className="text-sm text-gray-600 mt-4">Yogyakarta</p>
+              </div>
+              <div className="md:col-span-7 text-sm text-gray-700 leading-relaxed space-y-4">
+                <p>
+                  I'm an Informatics student with a dedicated to building clean,
+                  responsive, and user-friendly web interfaces.
+                </p>
+                <p>
+                  Combining my academic foundation in computer science with
+                  modern web technologies, and pixel-perfect design to bring
+                  ideas to life on any screen.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="bg-white max-w-4xl p-8 md:p-14 shadow-xl mt-10">
+            <div className="mb-12">
+              <h2 className="text-2xl font-bold mb-8">Professional skillset</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8">
+                <div className="flex items-center gap-3">
+                  <span className="w-3 h-3 bg-blue-500 shrink-0"></span>
+                  <span className="text-sm md:text-base">
+                    Frontend Development
+                  </span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="w-3 h-3 bg-blue-500 shrink-0"></span>
+                  <span className="text-sm md:text-base">
+                    Backend Development
+                  </span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="w-3 h-3 bg-blue-500 shrink-0"></span>
+                  <span className="text-sm md:text-base">
+                    Teamwork & Collaboration
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 className="text-2xl font-bold mb-8 text-gray-900">
+                Languages
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8">
+                <div className="flex items-center gap-3">
+                  <span className="w-3 h-3 bg-blue-500 shrink-0"></span>
+                  <span className="text-sm md:text-base">
+                    Indonesian (native)
+                  </span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="w-3 h-3 bg-blue-500 shrink-0"></span>
+                  <span className="text-sm md:text-base">
+                    English (proficient)
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </div>
